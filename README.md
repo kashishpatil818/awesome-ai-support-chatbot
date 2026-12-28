@@ -4,12 +4,14 @@
 
 A field guide to tools and research for building useful, accountable AI support. Use it to assemble a shortlist, then test against your own tickets.
 
-<kbd>FIELD GUIDE</kbd> <kbd>WORK IN PROGRESS</kbd> <kbd>LAST REVIEWED · 28 DEC 2026</kbd>
+![111 resources](https://img.shields.io/badge/resources-111-087f73) ![Field guide](https://img.shields.io/badge/chat%20%2F%20voice%20%2F%20RAG-field%20guide-183c46) ![Links checked 28 Dec 2026](https://img.shields.io/badge/links_checked-28_Dec_2026-087f73)
 
 [Compare platforms](#featured-platforms) · [Directory](#directory) · [Support](#support-and-commerce) · [Voice](#voice-and-real-time-agents) · [Messaging](#whatsapp-and-messaging) · [RAG](#retrieval-and-rag) · [Open projects](#open-projects-and-deployment) · [Evaluation](#evaluation-observability-and-safety) · [Pilot](#run-a-pilot) · [Reading](#reading) · [Website](https://kashishpatil818.github.io/awesome-ai-support-chatbot/)
 
 > **Scope:** Commercial and open projects belong here. The featured order is editorial, not a benchmark or a claim of superiority. Pricing and integrations change; confirm them with the provider. This directory is being expanded.
 >
+Link reachability was checked on 28 December 2026 with an automated scan and manual rechecks of flagged resource URLs. That is not a product audit; destinations and features can change.
+
 ## Featured platforms
 
 | # | Platform | Where it can fit | Strength | Limitation or pilot check |
