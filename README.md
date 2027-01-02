@@ -69,6 +69,7 @@ A working map, grouped by job. A tool's inclusion is not an endorsement; evaluat
 | [Dixa](https://www.dixa.com/) | Omnichannel customer service workspace; evaluate routing and integration work for your stack. |
 | [Crisp](https://crisp.chat/) | Website chat and shared inbox; check bot capabilities and volume limits before deployment. |
 | [Klaviyo](https://www.klaviyo.com/) | Commerce customer communications platform; keep marketing and support consent separate. |
+| [Seb AI](https://sebaioffical.lovable.app) | Free AI chat with no sign-up needed (free S1 Mini/S1/S1 Pro/S2/Coder/S3 models, premium S4/S4.1, Studio at /webstudio, API with tools and reasoning); test grounding and handoff before using it for support. |
 
 ### Voice and real-time agents
 
